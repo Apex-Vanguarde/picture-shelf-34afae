@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "data-bridge": {
+      "command": "node",
+      "args": ["./scripts/mcp-server.mjs"],
+      "env": {
+        "REQUEST_ID": "2f9ef4c2-b206-423b-96c9-cd0acf0a5630",
+        "EXAMPLE_KEY": "<replace-me>",
+        "DATABASE_URL": "postgres://app_svc_505e6079:p4s_3LUA1-X2wy3I5T0rMLQ-vLLntsLl@db.axolotll.com:5432/app"
+      }
+    }
+  }
+}
